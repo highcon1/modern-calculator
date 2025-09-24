@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="an exquisite web calculator">
+    <title>Web Calculator</title>
+    <script src="https://kit.fontawesome.com/843c06f4aa.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+    <div class="outer">
+        <div class="display-holder"><input type="text" class="display" id="display-v" disabled></div>
+        <div id="display_ii"><input type="text" class="display_2" id="display-v2" disabled></div>
+        <div class="container">
+            <button id="clean" class="btn-style" type="button">AC</button>
+            <button id="delete" class="btn-style" type="button" data-value="del"><i class="fa-solid fa-arrow-left"></i></button>
+            <button id="percent" class="btn-style" type="button" data-value="%"><i class="fa-solid fa-percent"></i></button>
+            <button id="divider" class="btn-style bg_color" type="button" data-value="÷"><i class="fa-solid fa-divide"></i></button>
+        </div>
+
+        <div class="container">
+            <button class="btn-style" type="button">7</button>
+            <button class="btn-style" type="button">8</button>
+            <button class="btn-style" type="button">9</button>
+            <button id="multiplier" class="btn-style bg_color" type="button" data-value="x"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div class="container">
+            <button class="btn-style" type="button">4</button>
+            <button class="btn-style" type="button">5</button>
+            <button class="btn-style" type="button">6</button>
+            <button id="minus" class="btn-style bg_color" type="button" data-value="-"><i class="fa-solid fa-minus"></i></button>
+        </div>
+
+        <div class="container">
+            <button class="btn-style" id="btn-1" type="button">1</button>
+            <button class="btn-style" id="btn-2" type="button">2</button>
+            <button class="btn-style" id="btn-3" type="button">3</button>
+            <button id="plus" class="btn-style bg_color" id="btn-plus" type="button" data-value="+"><i class="fa-solid fa-plus"></i></button>
+        </div>
+
+        <div class="container">
+            <button class="btn-style btn-special" type="button">0</button>
+            <button class="btn-style" type="button">.</button>
+            <button id="equality" class="btn-style bg_color" type="button" data-value="="><i class="fa-solid fa-equals"></i></button>
+        </div>
+
+    </div>
+    
+    <script src="./scripts/main.js"></script>
+</body>
+</html>
