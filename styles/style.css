@@ -73,3 +73,37 @@ body{
 .bg_color {
     background-color: #ff9502;
 }
+
+@media screen and (max-width: 475px ) {
+    .display_2 {
+        height: 40px;
+        font-size: 50px;
+        padding-right: 30px;
+    }
+
+    #display-v {
+        padding-right: 30px;
+        height: fit-content;
+        font-size: 35px;
+    }
+
+    .outer {
+        height: 100%;
+        width: 100%
+    }
+
+    .display-holder {
+        margin-top: 8rem;
+        height: auto;
+    }
+
+    .btn-style {
+        height: 70px;
+        width: 70px;
+        font-size: 24px;
+    }
+
+    .btn-special {
+        width: 170px;
+    }
+}
